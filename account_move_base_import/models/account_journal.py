@@ -155,7 +155,8 @@ class AccountJournal(models.Model):
         return global_commission_amount
 
     def _get_extra_move_line_vals_list(self, parser, move):
-        """Insert extra lines after the main statement lines.
+        """
+        Insert extra lines after the main statement lines.
 
         After the main statement lines have been created, you can override this
         method to create extra statement lines.
